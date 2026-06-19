@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Consultation Page (Bootstrap)</title>
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <nav class="header navbar navbar-expand-lg">
+    <div class="container px-3 pb-3 px-md-4 px-lg-2 d-flex flex-wrap align-items-start">
+
+        <!-- Hamburger left -->
+        <button class="navbar-toggler mt-3  order-1" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Logo right -->
+        <a class="navbar-brand order-2 order-lg-2 ms-auto me-0 pt-2" href="#">
+            <img src="./images/2_ithra-logo.png" alt="Ithra Logo" class="img-fluid" width="90">
+        </a>
+
+        <!-- Menu Section-->
+        <div class="collapse navbar-collapse order-3 order-lg-1 col-12 col-lg-auto mt-2 mt-lg-0" id="mainNavbar">
+            <div class="left-menu d-flex flex-column align-items-center align-items-lg-start mx-auto mx-lg-0">
+
+                <!-- Links -->
+                <ul class="navbar-nav top-menu flex-column flex-lg-row align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-gray link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning" href="#">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray" href="#">My Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray" href="#">العربية</a>
+                    </li>
+                </ul>
+
+                <ul class="navbar-nav main-menu flex-column flex-lg-row align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-gray" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray" href="#">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray active" href="#">Book Consultation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-gray" href="#">FAQ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    </nav>
+
+    <main>
+        <section class="consultation-section">
+            <div class="container">
+                <div class="pb-5">
+                    <h1 class="pb-3 text-secondary form-control-plaintext fw-normal">Book a Consultation</h1>
+
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga veniam iusto modi dolor nesciunt accusantium fugit aliquam, vero, perspiciatis quos aliquid consequuntur qui repudiandae enim a voluptate consectetur, autem sit. Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas porro nobis id eum possimus ipsa obcaecati, adipisci a voluptatum modi ut exercitationem impedit magnam maxime tempore hic quidem? Numquam, iste.</p>
+                </div>
+
+                <form class="mb-5">
+
+                    <div class="mb-5">
+                        <label for="fullName" class="form-label text-secondary">Full name</label>
+                        <input type="text" id="fullName" class="form-control rounded-pill py-2 px-4 border-secondary"
+                        placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="mb-5">
+                        <label for="Email" class="form-label text-secondary">Email</label>
+                        <input type="Email" id="Email" class="form-control rounded-pill py-2 px-4 border-secondary"
+                        placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="mb-5">
+                        <label for="number" class="form-label text-secondary">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control rounded-pill py-2 px-4 border-secondary" placeholder="Enter your number" required>
+                    </div>
+
+                    <!-- Reason -->
+                    <div>
+                        <p class="text-secondary">Why do you want to book this consultation session? </p>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input border-black border-1" type="checkbox" id="reason1" checked>
+                            <label class="form-check-label" for="reason1">
+                                Inquiries about Ithra Academy
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="reason1">
+                            <label class="form-check-label" for="reason1">
+                                Inquiries about the domains
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="reason1">
+                            <label class="form-check-label" for="reason1">
+                                Inquiries about certain course
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="reason1" checked>
+                            <label class="form-check-label mb-3" for="reason1">
+                                Other
+                            </label>
+                        </div>
+
+                        <input type="text" id="other-reason" class="form-control rounded-pill py-2 px-4 border-secondary" placeholder="Enter Reason">
+                    </div>
+
+                    <!-- Text area -->
+                    <div class="mb-4 mt-5">
+                        <label for="message" class="form-label text-secondary">Tell US More (optional)</label>
+                        <textarea id="message" class="form-control rounded-5 p-4 border-secondary" rows="5"
+                        placeholder="Placeholder text"></textarea>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="message" class="form-label text-secondary">Please select the preferred date and time</label>
+                        <textarea id="message" class="form-control rounded-5 p-4 border-secondary" rows="5"
+                        placeholder="Calendar view showing work day of next month only"></textarea>
+                    </div>
+
+                    <!-- Time box -->
+                    <div class="mb-4">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="time1" checked>
+                            <label class="form-check-label" for="reason1">
+                                8:00 am - 8:30 am
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="time1">
+                            <label class="form-check-label" for="reason1">
+                                8:00 am - 8:30 am
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="time1">
+                            <label class="form-check-label" for="reason1">
+                                8:00 am - 8:30 am
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="time1">
+                            <label class="form-check-label" for="reason1">
+                                8:00 am - 8:30 am
+                            </label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="time1">
+                            <label class="form-check-label" for="reason1">
+                                8:00 am - 8:30 am
+                            </label>
+                        </div>
+
+                    </div>
+                    <button type="submit" class="btn btn-warning rounded-pill px-5 py-1 mb-5">
+                        Book Now
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer section start -->
+    <footer class="footer-main bg-black text-white">
+    <div class="container px-3 pb-4 px-md-4 px-lg-5">
+
+        <!-- Footer Top -->
+        <div class="row gy-4 text-center text-lg-start justify-content-between footer-top">
+
+            <!-- Contact -->
+            <div class="col-12 col-md-4 col-lg-3 mb-4 mb-md-0 fs-5">
+                <a href="#" class="text-decoration-none text-reset d-block mb-1 ">Contact Us</a>
+                <p class="mb-1">International: +966-13-816-9799</p>
+                <p class="mb-1">Toll Free: 800-122-1224</p>
+                <p class="mb-0 text-decoration-none">
+                    Email:
+                    <a href="mailto:info@ithra.com" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">
+                        info@ithra.com
+                    </a>
+                </p>
+            </div>
+
+            <!-- Quick Links 1 -->
+            <div class="col-12 col-md-4 col-lg-3 mb-4 mb-md-0 fs-5">
+                <a href="#" class="text-decoration-none text-reset d-block mb-1">Quick Links</a>
+                <ul class="list-unstyled mb-0">
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">About Ithra Academy</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Courses</a></li>
+                    
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Coaching</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">FAQ</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">About Ithra</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Visit Ithra</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Ithra Website</a></li>
+                </ul>
+            </div>
+
+            <!-- Quick Links 2 -->
+            <div class="col-12 col-md-4 col-lg-3 mb-4 mb-md-0 fs-5">
+                <a href="#" class="text-decoration-none text-reset d-block mb-1">Quick Links</a>
+                <ul class="list-unstyled mb-0">
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">About Ithra Academy</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Courses</a></li>
+                    
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Coaching</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">FAQ</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">About Ithra</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Visit Ithra</a></li>
+
+                    <li><a href="#" class="text-white link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning">Ithra Website</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Footer Middle -->
+        <div class="d-flex flex-column flex-md-row gap-4 justify-content-between align-items-center footer-middle">
+            <div class="ih-social-icon d-flex gap-3 pt-5">
+                <a href="#" class="text-reset"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="text-reset"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-reset"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="text-reset"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+
+            <img class="ih-bottom-img" src="./images/3_ithra-logo_Footer.png" alt="Ithra logo">
+        </div>
+
+        <hr class="footer-line">
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom d-flex flex-column flex-md-row text-center text-md-start align-items-center justify-content-center justify-content-md-start gap-3 gap-md-5 mb-4 mb-md-0">
+            <p class="mb-0 text-dark">© 2021 Saudi Arabian Oil Co. King Abdulaziz Center for World Culture</p>
+
+            <a href="#" class="footer-bottom link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning text-body">Terms & Conditions</a>
+
+            <a href="#" class="footer-bottom link-underline-opacity-0 link-underline-opacity-100-hover link-underline-warning text-body">Privacy Policy</a>
+        </div>
+
+    </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

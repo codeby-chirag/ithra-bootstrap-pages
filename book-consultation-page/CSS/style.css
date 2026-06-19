@@ -1,0 +1,17 @@
+.navbar .nav-link {
+    color: gray !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    border-bottom: 1px solid #ffc107;
+}
+
+.form-check-input:checked {
+    background-color: #ffc107 !important;
+    border-color: #ffc107 !important;
+}
+
+.form-check-input {
+    border: 2px solid #000000 !important;
+}
